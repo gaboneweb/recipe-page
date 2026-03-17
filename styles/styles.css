@@ -1,5 +1,6 @@
 :root {
     --rose-800: #7A284E;
+    --rose-50 :#FFF7FB;
     --stone-900: #312E2C;
     --stone-600:#5F564D;
     --stone-150 : #E3DDD7;
@@ -35,7 +36,12 @@
 }
 
 body {
+    display: grid;
+    place-items: center;
     min-height: 100vh;
+    color: var(--stone-600);
+    background-color: var(--stone-100);
+    scroll-behavior: smooth;
 }
 
 .text-preset-1 {
@@ -73,6 +79,81 @@ body {
     font-size: 1rem;
 }
 
+.main {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2.5rem;
+    padding: 2.5rem;
+    max-width: 700px;
+    background-color: var(--white);
+    margin: 20px;
+    border-radius: 1.5rem;
+}
+
+
+section > * {
+    width: 100%;
+}
+
+figure > * {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.recipe-info {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.5rem;
+}
+
+
+.preperation{
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    padding: 1.5rem;
+    background-color: var(--rose-50);
+}
+
+
+.title {
+    color: var(--stone-900);
+}
+
+ol, ul {
+    list-style-position: inside;
+}
+
+span {
+    color: var(--stone-900);
+    font-weight: bold;
+}
+
+.top-image {
+    height: 300px;
+}
+
+.instruc-list li::marker {
+    color: var(--rose-800);
+}
+
+.list-text {
+    color: var();
+}
+
+.color-rose-800 {
+    color: var(--rose-800);
+}
+
+.color-brown-800 {
+    color: var(--brown-800);
+}
 
 .attribution { 
     font-size: 11px; 
